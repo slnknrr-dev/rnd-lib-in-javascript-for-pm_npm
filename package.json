@@ -1,0 +1,67 @@
+{
+  "name": "@slnknrr/rnd-ez",
+  "version": "1.2.0",
+  "description": "Standards-correct random test data on top of @slnknrr/rnd-im: RFC / ISO / ANSI identifiers with valid check digits, linked people profiles, passports with ICAO 9303 MRZ, payment cards",
+  "keywords": [
+    "random",
+    "fake",
+    "faker",
+    "test-data",
+    "fixtures",
+    "mock",
+    "uuid",
+    "ipv6",
+    "mac-address",
+    "iban",
+    "isbn",
+    "vin",
+    "mrz",
+    "icao-9303",
+    "passport"
+  ],
+  "license": "MIT",
+  "author": "Yury Slinkin <slnknrr.dev@gmail.com> (https://github.com/slnknrr-dev)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/slnknrr-dev/rnd-lib-in-javascript-for-pm_npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/slnknrr-dev/rnd-lib-in-javascript-for-pm_npm/issues"
+  },
+  "homepage": "https://github.com/slnknrr-dev/rnd-lib-in-javascript-for-pm_npm/tree/rnd-ez#readme",
+  "funding": {
+    "type": "ko-fi",
+    "url": "https://ko-fi.com/slnknrr"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./rndez-lib.js",
+    "./lib": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./rndez-lib.js",
+  "files": [
+    "rndez-lib.js",
+    "lib",
+    "VALUES_RND.md",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/index.js",
+    "values": "node scripts/values.js",
+    "oui": "node scripts/oui.js",
+    "bench": "node demos/bench.js",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@slnknrr/rnd-im": "^1.2.0"
+  }
+}
