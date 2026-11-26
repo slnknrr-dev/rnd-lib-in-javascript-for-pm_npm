@@ -1,0 +1,75 @@
+{
+  "name": "@slnknrr/rnd-im",
+  "version": "1.2.0",
+  "description": "Compile-once random generators over pluggable PRNGs: exact-range integers, floats, any-alphabet numbers, V8 Smi, buffer-backed string templates, object() and json() with field references",
+  "keywords": [
+    "random",
+    "rng",
+    "prng",
+    "csprng",
+    "seed",
+    "sfc32",
+    "xoshiro",
+    "mulberry32",
+    "bigint",
+    "smi",
+    "template",
+    "generator",
+    "json",
+    "fixtures",
+    "test-data"
+  ],
+  "license": "MIT",
+  "author": "Yury Slinkin <slnknrr.dev@gmail.com> (https://github.com/slnknrr-dev)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/slnknrr-dev/rnd-lib-in-javascript-for-pm_npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/slnknrr-dev/rnd-lib-in-javascript-for-pm_npm/issues"
+  },
+  "homepage": "https://github.com/slnknrr-dev/rnd-lib-in-javascript-for-pm_npm/tree/rnd-im#readme",
+  "funding": {
+    "type": "ko-fi",
+    "url": "https://ko-fi.com/slnknrr"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./rnd-im.d.ts",
+      "default": "./rnd-im.js"
+    },
+    "./lib": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./rnd-im.js",
+  "types": "./rnd-im.d.ts",
+  "files": [
+    "rnd-im.js",
+    "rnd-im.d.ts",
+    "rndim-lib.js",
+    "lib",
+    "VALUES_RND.md",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/index.js",
+    "bench": "node demos/bench.js",
+    "types": "tsc --noEmit --strict --target es2022 --module nodenext --moduleResolution nodenext tests/types-check.ts",
+    "prepublishOnly": "npm run types && npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
